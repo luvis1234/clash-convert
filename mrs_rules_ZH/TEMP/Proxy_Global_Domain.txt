@@ -23204,6 +23204,7 @@
 +.snjulebu.com
 +.snk-corp.co.jp
 +.snk-corp.info
++.snkesports.com
 +.snkplaymore.info
 +.snmc.io
 +.snow.me
@@ -29537,6 +29538,7 @@ dns-tls.qis.io
 dns.aa.net.uk
 dns.aaflalo.me
 dns.containerpi.com
+dns.dns-over-https.com
 dns.dnsoverhttps.net
 dns.flatuslifir.is
 dns.google

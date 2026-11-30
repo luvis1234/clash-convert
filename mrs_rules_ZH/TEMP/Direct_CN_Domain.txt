@@ -70666,6 +70666,7 @@
 +.open-open.com
 +.open-search.org
 +.open-verify.cc
++.open.ad.jp
 +.open.cd
 +.open1024.com
 +.open147.com
