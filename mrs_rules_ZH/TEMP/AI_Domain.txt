@@ -408,6 +408,7 @@
 +.sora.com
 +.sourcegraph.com
 +.sourcery.ai
++.spacexsi.com
 +.speechify.com
 +.spicywriter.com
 +.sso.amazonaws.com
