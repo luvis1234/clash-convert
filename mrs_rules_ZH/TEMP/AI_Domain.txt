@@ -5,11 +5,13 @@
 +.ai.cloudflare.com
 +.ai.com
 +.ai.google.dev
++.ai.meta.com
 +.ai.studio
 +.ai21.com
 +.ai21labs.com
 +.aicode.googleapis.com
 +.aida.googleapis.com
++.aidemos.meta.com
 +.aiplatform.googleapis.com
 +.aisandbox-pa.googleapis.com
 +.aistudio.google.com
@@ -449,6 +451,7 @@
 +.vast.ai
 +.vellum.ai
 +.venmo.com
++.vibes.ai
 +.viggle.ai
 +.voice.ai
 +.voyageai.com
@@ -476,8 +479,6 @@
 +.zenrows.com
 ai-gateway.vercel.sh
 ai.developer.meta.com
-ai.meta.com
-aidemos.meta.com
 alkalicore-pa.clients6.google.com
 alkalimakersuite-pa.clients6.google.com
 anthropic-com.ghost.io
