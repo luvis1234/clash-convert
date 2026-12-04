@@ -1814,6 +1814,7 @@
 +.15ms.com
 +.15scsc.com
 +.15sn.com
++.15tqj.com
 +.15tqw.com
 +.15wkd6i45lq3.com
 +.15xdd.com
@@ -10286,6 +10287,7 @@
 +.aibox.eu.org
 +.aibreeno.com
 +.aibrm.com
++.aibsd.com
 +.aibwz.asia
 +.aic707.com
 +.aicai.com
@@ -42672,6 +42674,7 @@
 +.haishuokj.com
 +.haishuu.com
 +.haita.io
++.haita.tv
 +.haitaibrowser.com
 +.haitaichina.com
 +.haitakuajing.com
@@ -43412,6 +43415,7 @@
 +.harseen.com
 +.harsom.com
 +.hart-worldwide.com
++.haruhana.icu
 +.harvestcm.com
 +.harvesthanger.com
 +.harvestsharp.com
@@ -44378,6 +44382,7 @@
 +.hellogithub.com
 +.hellogitlab.com
 +.helloglobal.com
++.hellogroup.com
 +.hellogroup.vip
 +.hellogslb.com
 +.hellohuohu.com
@@ -48986,6 +48991,7 @@
 +.hzmeizhuo.com
 +.hzmest.com
 +.hzmetro.com
++.hzmetro.net
 +.hzmgdj.com
 +.hzmixc.com
 +.hzmkdq.com
@@ -56365,6 +56371,7 @@
 +.jxiaolan.com
 +.jxic.com
 +.jximage.com
++.jxinplay.com
 +.jxjatv.com
 +.jxjdgy.com
 +.jxjee.com
@@ -65980,6 +65987,7 @@
 +.mocache.com
 +.mocafilm.com
 +.mocartoon.com
++.mocdn.net
 +.mochadj.com
 +.mochafengbao.com
 +.mochateam.com
@@ -67358,6 +67366,7 @@
 +.n21ce.com
 +.n283nser4cjz.com
 +.n459.com
++.n5m2m.cc
 +.n5w.com
 +.n62f.vip
 +.n63.com
@@ -69614,6 +69623,7 @@
 +.notedeep.com
 +.notetao.com
 +.notetech.org
++.noth.me
 +.notion.pet
 +.notonlymoon.com
 +.notrisk.com
@@ -69785,6 +69795,7 @@
 +.nswyun.com
 +.nswzs.com
 +.nsxdns.com
++.nsxdns.net
 +.nsxww.com
 +.nsydt.com
 +.nsynu.com
@@ -74846,6 +74857,7 @@
 +.qjcz.com
 +.qjdchina.com
 +.qjfy.com
++.qjfyx.com
 +.qjhlw.com
 +.qjhm.com
 +.qjia.com
@@ -77360,6 +77372,7 @@
 +.rotora-china.com
 +.rotorgroup.com
 +.rouding.com
++.roudns.com
 +.rouexdmv.com
 +.roujiaosuo.com
 +.roukabz.com
@@ -90231,6 +90244,7 @@
 +.ttbyte.com
 +.ttbyte.net
 +.ttcad.com
++.ttcl.top
 +.ttdnsa.com
 +.ttdown.com
 +.ttdsw.com
@@ -100112,6 +100126,7 @@
 +.xmfunny.com
 +.xmfxgjzx.com
 +.xmgd.com
++.xmgdjt.net
 +.xmgouemc.com
 +.xmgps.com
 +.xmgsd.com
@@ -100291,6 +100306,7 @@
 +.xn--bjq584at06c.shop
 +.xn--btvs3aw8fhtbms310k.com
 +.xn--bxyy83e.net
++.xn--ces58mzziik1c.com
 +.xn--cesw6hd3s99f.com
 +.xn--cesx3oukw29l.com
 +.xn--chq84itwgrb674blm6f.com
