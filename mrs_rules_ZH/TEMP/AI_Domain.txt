@@ -330,6 +330,7 @@
 +.openai.org
 +.openaiapi-site.azureedge.net
 +.openaicom.imgix.net
++.openaimerge.com
 +.openart.ai
 +.openclaw.ai
 +.opencode.ai
@@ -396,6 +397,7 @@
 +.rytr.me
 +.sambanova.ai
 +.scrapingbee.com
++.searchgpt.com
 +.serpapi.com
 +.serper.dev
 +.sf16-short-sg.bytedapm.com
