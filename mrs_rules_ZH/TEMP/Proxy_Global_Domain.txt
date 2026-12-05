@@ -3616,7 +3616,6 @@
 +.benefitsforeveryworld.com
 +.bengalisexvideos.com
 +.benliton.com
-+.bentley
 +.bentobox.tv
 +.beric.me
 +.berizaryad.ru
@@ -6718,7 +6717,6 @@
 +.dabr.eu
 +.dabr.me
 +.dabr.mobi
-+.dabur
 +.dacebook.com
 +.dachix.com
 +.dad
@@ -7926,7 +7924,6 @@
 +.dungeonkeeper.cn
 +.dungeonkeeper.com
 +.dungeonkeeper.com.cn
-+.dunlop
 +.dunyabulteni.net
 +.duolaapian126.xyz
 +.duolaapian127.xyz
@@ -12010,7 +12007,6 @@
 +.helpshift.com
 +.helpster.de
 +.helpzhuling.org
-+.helsinki
 +.hembed.com
 +.hentai-ani.me
 +.hentai-archive.com
@@ -14765,7 +14761,6 @@
 +.june4commemoration.org
 +.junefourth-20.net
 +.junglobal.net
-+.juniper
 +.juoaa.com
 +.jupyter.org
 +.juroku.co.jp
@@ -15293,7 +15288,6 @@
 +.lamnia.co.uk
 +.lamrim.com
 +.lanasbigboobs.com
-+.lancaster
 +.landbank.com.tw
 +.landofhope.tv
 +.landrover
@@ -15603,7 +15597,6 @@
 +.linuxtoy.org
 +.lionhearts.co.kr
 +.lionsroar.com
-+.lipsy
 +.lipuman.com
 +.liquiditytp.com
 +.liquidvpn.com
@@ -18045,7 +18038,6 @@
 +.nationthailand.com
 +.nationwide.com
 +.nativeincolour.com.au
-+.natura
 +.naturalvoices.com
 +.nature.com
 +.naturemag.org
@@ -19365,6 +19357,7 @@
 +.open.com.hk
 +.openai.com
 +.openai.org
++.openaimerge.com
 +.openallweb.com
 +.openamt.com
 +.openapiplatform.com
@@ -20850,7 +20843,6 @@
 +.practicalbusinessskills.com
 +.practicalmoneyskills.ca
 +.practicalmoneyskills.jp
-+.pramerica
 +.prastitutki.ru
 +.praxi
 +.prayforchina.net
@@ -21167,6 +21159,7 @@
 +.qcomgeo2.com
 +.qctconnect.com
 +.qdiehzz7.me
++.qgcmz.com
 +.qgirl.com.tw
 +.qi-gong.me
 +.qianbai.tw
@@ -21596,7 +21589,6 @@
 +.redporno.cz
 +.redpornpictures.com
 +.redsexhub.com
-+.redstone
 +.redteenporn.com
 +.redtub3xxx.com
 +.redtube.blog
@@ -22349,6 +22341,7 @@
 +.seapuff.com
 +.search.com
 +.search.xxx
++.searchgpt.com
 +.searchlightpictures.com
 +.searchtruth.com
 +.searx.me
@@ -22739,7 +22732,6 @@
 +.sharpdaily.tw
 +.shat-tibet.com
 +.shattered.io
-+.shaw
 +.shazam.com
 +.shdd.ink
 +.shedevrum.ai
@@ -27112,6 +27104,7 @@
 +.wadax.ne.jp
 +.waffle1999.com
 +.wahas.com
++.waifulabs.com
 +.waigaobu.com
 +.waikeung.org
 +.wailaike.net
@@ -27690,7 +27683,6 @@
 +.wolfberries.ru
 +.wolframalpha.com
 +.wolfsex-me.sbs
-+.wolterskluwer
 +.wolterskluwer.com
 +.womany.net
 +.wombo.ai
@@ -28265,6 +28257,7 @@
 +.xn--s9brj9c
 +.xn--sgt856gbjl.cc
 +.xn--sjqr38j.com
++.xn--tiq30f9x7a5ym3tz.com
 +.xn--tkry91n.com
 +.xn--u2u927b.com
 +.xn--ubt498knmf.com
