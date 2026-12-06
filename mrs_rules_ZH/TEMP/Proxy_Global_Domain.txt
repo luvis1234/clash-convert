@@ -5088,6 +5088,9 @@
 +.bybit.biz
 +.bybit.cloud
 +.bybit.com
++.bybit.eu
++.bybit.kz
++.bybit.org
 +.bybitglobal.com
 +.bycbe.com
 +.bycsi.com
@@ -27791,6 +27794,7 @@
 +.wsjplus.com
 +.wsjshop.com
 +.wsjwine.com
++.wsot2022.com
 +.wtbn.org
 +.wtc
 +.wtf
