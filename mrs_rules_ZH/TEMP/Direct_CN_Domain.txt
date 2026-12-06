@@ -9844,6 +9844,7 @@
 +.adyoc.com
 +.adyounger.com
 +.adyuedong.com
++.adyunyi.com
 +.adzhp.cc
 +.adzhp.net
 +.adzhp.site
@@ -55922,6 +55923,7 @@
 +.jufa.vip
 +.jufaanli.com
 +.jufair.com
++.jufenba.com
 +.jufeng313.com
 +.jufengcap.com
 +.jufengcompany.com
@@ -86547,6 +86549,7 @@
 +.szydyy.com
 +.szyfai.com
 +.szyfdz.net
++.szyfyy.com
 +.szygcgpt.com
 +.szyh.org
 +.szyhja.com
@@ -99972,6 +99975,7 @@
 +.xkbjm.com
 +.xkcd.in
 +.xkcun.com
++.xkdaili.com
 +.xkdywl.com
 +.xkeirofiowef.com
 +.xker.com
@@ -102585,6 +102589,7 @@
 +.yegrand.com
 +.yegu168.com
 +.yeguo-duanju.online
++.yeguo.app
 +.yeguodj.com
 +.yeguohd.com
 +.yehoochina.com
