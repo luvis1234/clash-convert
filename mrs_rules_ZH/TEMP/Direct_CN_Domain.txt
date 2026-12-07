@@ -9439,6 +9439,7 @@
 +.abcs8.com
 +.abcsbank.com
 +.abctime.com
++.abctimecdn.com
 +.abctougu.com
 +.abcve.com
 +.abcxyzkk.xyz
@@ -18574,6 +18575,7 @@
 +.cbex.com
 +.cbfau.com
 +.cbgcloud.com
++.cbge.top
 +.cbhb.biz
 +.cbi360.net
 +.cbiachina.com
@@ -31516,6 +31518,7 @@
 +.eeskill.com
 +.eeso.net
 +.eestar.com
++.eetfo.com
 +.eetoday.com
 +.eetop.com
 +.eetrend.com
@@ -50640,6 +50643,7 @@
 +.imgzy360.com
 +.imhan.com
 +.imhdr.com
++.imhu.ink
 +.imhuchao.com
 +.imiaomeng.com
 +.imibaby.net
@@ -72445,6 +72449,7 @@
 +.pipuda.com
 +.piqs.com
 +.piscesys.com
++.pistag.com
 +.pisx.com
 +.pitayaio.com
 +.piuqiupia.com
@@ -81833,6 +81838,7 @@
 +.shumayin.com
 +.shumazhaopian.com
 +.shumeipai.net
++.shumengsomate.com
 +.shumenol.com
 +.shumensy.com
 +.shumiao.com
@@ -86701,6 +86707,7 @@
 +.tabxexplorer.com
 +.tachangxing.com
 +.tactan.net
++.tadelove.com
 +.tadiao365.com
 +.tadsim.com
 +.tadsim.net
@@ -89349,7 +89356,6 @@
 +.tokenglish.com
 +.tokenrhythm.studio
 +.tokensky.net
-+.tokentracker.cc
 +.tokimekiclub.org
 +.tol.vip
 +.tol24.com
@@ -94127,6 +94133,7 @@
 +.webankwyd.com
 +.webarcx.com
 +.webcamx666.com
++.webchecks.site
 +.webclose-whatsapp.com
 +.webetter-ad.com
 +.webfalse.com
