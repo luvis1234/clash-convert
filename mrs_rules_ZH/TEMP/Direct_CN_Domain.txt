@@ -7034,7 +7034,6 @@
 +.6tennis.com
 +.6thhosp.com
 +.6tiantian.com
-+.6tie.com
 +.6tktrd.com
 +.6tt.com
 +.6tu.com
@@ -7682,6 +7681,7 @@
 +.804c3f72a13dad45.com
 +.805481.com
 +.80585.com
++.80597668.com
 +.805a8702410281.beer
 +.8065f8f0f10261.beer
 +.807.com
@@ -8544,6 +8544,7 @@
 +.922997xtz2.shop
 +.923578.xyz
 +.923f92a4e1df1753.com
++.92431820.com
 +.924747.com
 +.925g.com
 +.926kf.com
@@ -11158,7 +11159,6 @@
 +.aliyuncdn.com
 +.aliyuncdn.net
 +.aliyunceng.com
-+.aliyuncname.xyz
 +.aliyuncs.com
 +.aliyuncsslb.com
 +.aliyuncsslbintl.com
@@ -15418,7 +15418,6 @@
 +.bilibiligame.net
 +.bilibilihelper.com
 +.bilibilipay.com
-+.bilibiliq.com
 +.bilibilitoy.com
 +.bilicdn1.com
 +.bilicdn2.com
@@ -15437,7 +15436,6 @@
 +.biliintl.com
 +.bilimanga.net
 +.bilinl.com
-+.bilinovel.com
 +.biliplus.com
 +.biliui.com
 +.bilive.com
@@ -43392,7 +43390,6 @@
 +.happi123.com
 +.happigo.com
 +.happy-ti.com
-+.happy-vpn.com
 +.happy88.com
 +.happycodeboy.com
 +.happycoding.online
@@ -57145,6 +57142,7 @@
 +.kantianqi.net
 +.kantsuu.com
 +.kantu.com
++.kanturj.com
 +.kanv7k.live
 +.kanwuye.com
 +.kanwz.net
@@ -74610,7 +74608,6 @@
 +.qingsongchou.com
 +.qingsongjituan.com
 +.qingsongjkkj.com
-+.qingsongzhuan.online
 +.qingsonngxx.com
 +.qingstor.com
 +.qingstorage.com
@@ -76662,7 +76659,6 @@
 +.red-apple.net
 +.red-yellow.net
 +.redacted.ch
-+.redapplechina.com
 +.redatoms.com
 +.redbaby.com
 +.redbascket.com
@@ -99479,6 +99475,7 @@
 +.xinjingxiang.com
 +.xinjiren.com
 +.xinjisuan.net
++.xinjngtech.com
 +.xinju.fun
 +.xinjunshi.net
 +.xinjunshicn.net

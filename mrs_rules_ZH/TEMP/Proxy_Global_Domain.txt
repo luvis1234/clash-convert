@@ -18855,7 +18855,6 @@
 +.ntp.t.ring.gr.jp
 +.ntp.tohoku.ac.jp
 +.ntp.tut.ac.jp
-+.ntp.ufe.cz
 +.ntp0.ring.gr.jp
 +.ntp1.jst.mfeed.ad.jp
 +.ntp1.plala.or.jp
@@ -21289,6 +21288,8 @@
 +.qwant.de
 +.qwant.fr
 +.qwant.it
++.qwen.ai
++.qwenlm.ai
 +.qx.net
 +.qxbbs.org
 +.qysg.cc
@@ -24964,7 +24965,6 @@
 +.time-messenger.ru
 +.time.com
 +.time.gov
-+.time.nrc.ca
 +.timefxapp.com
 +.timeinc.net
 +.timelinestoryteller.com
@@ -29608,8 +29608,8 @@ mktgw1.ibllc.ch
 mktgw1.ibllc.com.hk
 muse.jhu.edu
 nbbb1bb7.pmhcjk.com
-ntp-c.colorado.edu
 ntp.time.nl
+ntp.ufe.cz
 ntp0.ntp-servers.net
 ntp1.ntp-servers.net
 ntp1.time.nl
@@ -29648,11 +29648,13 @@ rsshub.umzzz.com
 rsshub.woodland.cafe
 rsshub2.asailor.org
 security-filter-dns.cleanbrowsing.org
+stdtime.gov.hk
 straitsx-826709081262441084-b790f87a2ae6fd417434295.freshchat.com
-ut1-time.colorado.edu
-utcnist.colorado.edu
-utcnist2.colorado.edu
-utcnist3.colorado.edu
+time.chu.nrc.ca
+time.hko.hk
+time.nrc.ca
+time.smg.gov.mo
+time.ufe.cz
 voice.telephony.goog
 vsmarketplacebadge.apphb.com
 wholesale.mmsmvno.com
