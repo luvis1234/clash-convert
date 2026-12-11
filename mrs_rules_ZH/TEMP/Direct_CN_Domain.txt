@@ -28757,6 +28757,7 @@
 +.discuzfans.net
 +.discuzlab.com
 +.disenjn.com
++.dishang.com
 +.dishen.com
 +.dishuge.com
 +.dishuizhijia.com
@@ -34906,6 +34907,7 @@
 +.fosunmetal.com
 +.fosunpharma.com
 +.fosunwanbang.com
++.fosunxcz.com
 +.fotile.com
 +.fotileglobal.com
 +.fotilestyle.com
@@ -38828,6 +38830,7 @@
 +.gotozhuan.com
 +.gotran.com
 +.gotvg.com
++.gou.fan
 +.goubrand.com
 +.gouchezj.com
 +.goufang.com
@@ -59253,6 +59256,7 @@
 +.laizi.net
 +.lajoson.com
 +.lakala.com
++.lakecn.com
 +.lalaba.com
 +.lalavision.com
 +.lalawaimai.com
@@ -75295,6 +75299,7 @@
 +.qqywf.com
 +.qqyy.com
 +.qqzby.net
++.qqzeng.com
 +.qqzhi.com
 +.qqzi.net
 +.qqzimu.com
@@ -85245,6 +85250,7 @@
 +.sveir.xyz
 +.svell.net
 +.svenhetin.com
++.svenson.vip
 +.svfrrg.com
 +.svgoptronics.com
 +.svimeng.com

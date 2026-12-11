@@ -373,6 +373,8 @@
 +.qoder.com
 +.qodo.ai
 +.quillbot.com
++.qwen.ai
++.qwenlm.ai
 +.read.ai
 +.recaptcha.net
 +.recraft.ai
