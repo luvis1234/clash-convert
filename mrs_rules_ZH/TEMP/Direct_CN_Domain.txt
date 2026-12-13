@@ -2963,6 +2963,7 @@
 +.23dns.com
 +.23do.com
 +.23du.com
++.23hh.la
 +.23img.com
 +.23job.net
 +.23ks.com
@@ -4643,6 +4644,7 @@
 +.4765.com
 +.47787.com
 +.4779.com
++.477zw3.com
 +.47819.com
 +.478bc6c1c10301.beer
 +.47964154c11021.beer
@@ -10759,6 +10761,7 @@
 +.aixiaola.com
 +.aixiashu.com
 +.aixiashu.info
++.aixiashu.la
 +.aixiashu.net
 +.aixiatxt.com
 +.aixiawx.com
@@ -22013,6 +22016,7 @@
 +.chuangjiangx.com
 +.chuangjieweidu.com
 +.chuangjing.com
++.chuangke.tv
 +.chuangkem.com
 +.chuangkeup.com
 +.chuangkit.com
@@ -29098,6 +29102,7 @@
 +.dmvideo.net
 +.dmvideo.org
 +.dmvvv.com
++.dmwxc.cc
 +.dmyouxi.com
 +.dmyy.cc
 +.dmzfa.com
@@ -30377,6 +30382,7 @@
 +.duslawyer.com
 +.dustess.com
 +.dustglobal.com
++.duswx.com
 +.dute.me
 +.dutenews.com
 +.dutyfreeyun.com
@@ -44328,6 +44334,7 @@
 +.heihekeji.com
 +.heijiaovip.com
 +.heilanhome.com
++.heiliao.com
 +.heilifun.com
 +.heilongjianggames.com
 +.heiluo.com
@@ -47605,6 +47612,7 @@
 +.huaxun-cc.com
 +.huaxunbaili.com
 +.huaxunholdings.com
++.huaya.cc
 +.huayang.net
 +.huayangsolar.com
 +.huayanwater.com
@@ -53561,6 +53569,7 @@
 +.jihuoyx.com
 +.jiiaa.com
 +.jiimore.com
++.jijia-co.com
 +.jijia.com
 +.jijiaerp.com
 +.jijiagames.com
@@ -54760,6 +54769,7 @@
 +.jmkxjt.com
 +.jmlanguan.com
 +.jmlfood.com
++.jmlldsc.com
 +.jmmsn.com
 +.jmmuseum.com
 +.jmnk300.com
@@ -58791,6 +58801,7 @@
 +.kuke.com
 +.kuke99.com
 +.kukecloud.com
++.kukecun.com
 +.kukongjian.com
 +.kukseo.com
 +.kuktxu.com
@@ -60310,6 +60321,7 @@
 +.letim-auto.com
 +.letinet.com
 +.leting.io
++.letnovel3.com
 +.letoour.com
 +.letotur.com
 +.letou8.com
@@ -60952,6 +60964,7 @@
 +.lilygo.cc
 +.lilysamericandiner.com
 +.limabaoxian.com
++.limaogushi.com
 +.limaoqiu.com
 +.limebenifit.com
 +.limei.org
@@ -62462,6 +62475,7 @@
 +.ltxbbs.com
 +.ltxhglass.com
 +.ltxjob.com
++.ltxs.la
 +.ltxsw.co
 +.ltxxgcxx.com
 +.ltxys.com
@@ -72451,6 +72465,7 @@
 +.pinqugongxiangktv.com
 +.pinqukeji.com
 +.pinshu.com
++.pinshuke1.com
 +.pinshuxsw.com
 +.pinsuodesign.com
 +.pintangshi.com
@@ -73648,6 +73663,7 @@
 +.qbj.cc
 +.qbjrxs.com
 +.qbjwater.com
++.qbmfxs.com
 +.qbox.me
 +.qbox.net
 +.qbtzjt.com
@@ -80821,6 +80837,8 @@
 +.shenshuo.net
 +.shenshuw.com
 +.shenshuxs.org
++.shenshuzw.info
++.shenshuzw.net
 +.shensuantang.com
 +.shensuokeji.com
 +.shenta.net
@@ -81689,6 +81707,7 @@
 +.shtxcj.com
 +.shtydic.com
 +.shu-ju.net
++.shu009.com
 +.shu163.com
 +.shuaigeshe.com
 +.shuaigun.com
@@ -81738,6 +81757,7 @@
 +.shuashuaapp.com
 +.shuashuati.com
 +.shuazhibo.com
++.shubang.net
 +.shubiaob.com
 +.shubl.com
 +.shucai001.com
@@ -81874,6 +81894,7 @@
 +.shukuai3.com
 +.shukuajing.com
 +.shukuge.com
++.shukuge.info
 +.shukun.press
 +.shukwai.com
 +.shulanapp.com
@@ -82818,6 +82839,7 @@
 +.sjsbk.com
 +.sjscjgytj.com
 +.sjsheji.com
++.sjshuku.com
 +.sjsrm.com
 +.sjsydq.com
 +.sjszt.com
@@ -83768,6 +83790,7 @@
 +.sosonsk.com
 +.sosoo.net
 +.sosorank.com
++.sososhu.com
 +.sososnap.com
 +.sososteel.com
 +.sosotec.com
@@ -94877,6 +94900,7 @@
 +.wenxuan.news
 +.wenxue100.com
 +.wenxue360.com
++.wenxue88.com
 +.wenxueapp.com
 +.wenxuedu.com
 +.wenxuem.com
@@ -97553,6 +97577,7 @@
 +.x1abo.com
 +.x23us.us
 +.x23wxw.com
++.x23wxw6.com
 +.x2552.com
 +.x2intell.com
 +.x315.com
@@ -97759,6 +97784,7 @@
 +.xbiqugu.info
 +.xbiqugu.net
 +.xbiquke.com
++.xbiquwk.com
 +.xbiquwx.la
 +.xbiquzw.com
 +.xbirder.com
@@ -97909,6 +97935,7 @@
 +.xdcdn.net
 +.xdcg100.com
 +.xddpay.com
++.xddxs.info
 +.xde.com
 +.xde538.com
 +.xdebike.com
@@ -100907,6 +100934,7 @@
 +.xuanhaikuwan.com
 +.xuanhao.com
 +.xuanhuange.com
++.xuanhuange.info
 +.xuanhuange.net
 +.xuanjigame.com
 +.xuanjingcn.com
@@ -106796,6 +106824,7 @@
 +.z7xz.com
 +.z82a3814j5.com
 +.z888.net
++.z8api.com
 +.z8cqv59kh3ip.com
 +.z8q.cc
 +.z99.biz
