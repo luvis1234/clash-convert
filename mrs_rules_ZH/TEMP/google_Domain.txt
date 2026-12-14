@@ -828,5 +828,6 @@
 +.ytimg.com
 +.zukunftswerkstatt.de
 +.zynamics.com
+antigravity.static.usercontent.goog
 google-ohttp-relay-safebrowsing.fastly-edge.com
 voice.telephony.goog

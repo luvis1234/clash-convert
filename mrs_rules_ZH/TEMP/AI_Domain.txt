@@ -374,6 +374,7 @@
 +.qodo.ai
 +.quillbot.com
 +.qwen.ai
++.qwen.com
 +.qwenlm.ai
 +.read.ai
 +.recaptcha.net
@@ -483,12 +484,17 @@
 +.zenrows.com
 ai-gateway.vercel.sh
 ai.developer.meta.com
+aicode.clients.google.com
+aicode.clients6.google.com
+alkalicore-pa.clients.google.com
 alkalicore-pa.clients6.google.com
+alkalimakersuite-pa.clients.google.com
 alkalimakersuite-pa.clients6.google.com
 anthropic-com.ghost.io
 anthropic.com.cdn.cloudflare.net
 antigravity-pa.googleapis.com
 antigravity.googleapis.com
+antigravity.static.usercontent.goog
 api.cloudflare.com
 api.msn.com
 api.ngc.nvidia.com
@@ -542,5 +548,6 @@ storage.googleapis.com
 sydney.bing.com
 telemetry.aws-language-servers.us-east-1.amazonaws.com
 waa-pa.clients6.google.com
+webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
 www.bing.com
