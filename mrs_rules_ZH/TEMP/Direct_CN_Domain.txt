@@ -44441,6 +44441,7 @@
 +.hellopcb.com
 +.hellorf.com
 +.hellostreetcat.com
++.hellotalk.com
 +.hellotalk8.com
 +.hellotw.com
 +.hellotyping.com
@@ -93899,6 +93900,7 @@
 +.wanxiangyouxian.com
 +.wanxiaochu.com
 +.wanxie.cc
++.wanxinggames.com
 +.wanxiquan.com
 +.wanyabox.com
 +.wanyan.com
@@ -103197,6 +103199,7 @@
 +.yifan211.com
 +.yifancdn.com
 +.yifancn.com
++.yifanera.com
 +.yifanggl.com
 +.yifanghy.com
 +.yifanmedia.net
