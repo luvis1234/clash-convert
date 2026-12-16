@@ -179,6 +179,7 @@
 +.fliki.ai
 +.flow.google
 +.flow.google.com
++.g.ai
 +.gamma.app
 +.gcp.databricks.com
 +.geller-pa.googleapis.com
