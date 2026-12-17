@@ -433,6 +433,7 @@
 +.sweep.dev
 +.synthesia.io
 +.syntx.ai
++.tabbit.ai
 +.tabbyml.com
 +.tabnine.com
 +.talkai.info

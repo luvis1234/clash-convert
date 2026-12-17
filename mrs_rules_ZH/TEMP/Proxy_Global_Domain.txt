@@ -17233,6 +17233,7 @@
 +.mobileview.page
 +.mobilevrxxx.com
 +.mobileways.de
++.mobilism.org
 +.mobimon.com.tw
 +.mobmyanmar.com
 +.moby.to
@@ -17746,6 +17747,7 @@
 +.my9nj.com
 +.myaccountglobalcash.com
 +.myactimes.com
++.myadx.net
 +.myamateurgirls.net
 +.myamateurtv.com
 +.myanniu.com
@@ -19361,6 +19363,7 @@
 +.open.com.hk
 +.openai.com
 +.openai.org
++.openaifoundation.org
 +.openaimerge.com
 +.openallweb.com
 +.openamt.com
@@ -24211,6 +24214,7 @@
 +.taa-usa.org
 +.taaze.tw
 +.tab
++.tabbit.ai
 +.tablesgenerator.com
 +.tabooporn.tv
 +.tabooporns.com
@@ -28776,6 +28780,7 @@
 +.yande.re
 +.yandex
 +.yandex-bank.net
++.yandex-metrica.ru
 +.yandex-team.com
 +.yandex-team.ru
 +.yandex.aero
