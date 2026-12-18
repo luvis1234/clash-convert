@@ -72936,6 +72936,7 @@
 +.polyhotel.com
 +.polyhotels.com
 +.polyinno.com
++.polymas.com
 +.polyreymed.com
 +.polytheatre.com
 +.polyv.net
@@ -78481,6 +78482,7 @@
 +.santelvxing.com
 +.santezjy.com
 +.santianfilter.net
++.santiyu.com
 +.santiyun.com
 +.santongit.com
 +.santostang.com
