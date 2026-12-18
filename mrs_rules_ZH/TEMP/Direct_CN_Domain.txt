@@ -71635,6 +71635,7 @@
 +.pandax.wiki
 +.pandolia.net
 +.panduoduo.net
++.panel-tag.com
 +.pangbu.com
 +.pangcheng.com
 +.pangdago.com
@@ -83308,6 +83309,7 @@
 +.smartmore.com
 +.smartoct.com
 +.smartont.net
++.smartpanle.com
 +.smartpigai.com
 +.smartpoweriot.com
 +.smartqilu.net
