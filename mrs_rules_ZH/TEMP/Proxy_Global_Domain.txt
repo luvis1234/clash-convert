@@ -4636,6 +4636,7 @@
 +.boldgrid.com
 +.bolehvpn.net
 +.bollywoodlife.com
++.bolt.new
 +.boltdns.net
 +.bonbonme.com
 +.bondagecomixxx.net
@@ -11489,6 +11490,8 @@
 +.gopivotal.net
 +.goporngate.com
 +.goproxing.net
++.goq.co.jp
++.goqsystem.com
 +.goragay.com
 +.gordonmoore.com
 +.goreforum.com
@@ -15786,6 +15789,9 @@
 +.lotuslight.org.hk
 +.lotuslight.org.tw
 +.louisvuitton.com
++.lovable.app
++.lovable.dev
++.lovableproject.com
 +.lovart.ai
 +.love-sextoys.co.uk
 +.love4porn.com
@@ -22694,6 +22700,7 @@
 +.sh-xuxingda.com
 +.sh83.xyz
 +.shadbase.com
++.shadcn.com
 +.shadeyouvpn.com
 +.shadow.ma
 +.shadowcomplex.com
@@ -25503,6 +25510,7 @@
 +.turbogvideos.com
 +.turbohide.com
 +.turbopages.org
++.turborepo.dev
 +.turborepo.org
 +.turbotax.com
 +.turkeyblocks.org
@@ -26066,6 +26074,9 @@
 +.v.ps
 +.v.recipes
 +.v.roucdn
++.v0.app
++.v0.com
++.v0.dev
 +.v2.help
 +.v2.hysteria.network
 +.v2ex.co
@@ -26257,6 +26268,7 @@
 +.veporno.net
 +.vercel-dns.com
 +.vercel-status.com
++.vercel-storage.com
 +.vercel.app
 +.vercel.blog
 +.vercel.com
