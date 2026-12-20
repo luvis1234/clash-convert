@@ -270,7 +270,9 @@
 +.lmarena.ai
 +.lmnt.com
 +.lmstudio.ai
++.lovable.app
 +.lovable.dev
++.lovableproject.com
 +.lovart.ai
 +.lpsnmedia.net
 +.luma.ai

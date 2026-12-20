@@ -15509,6 +15509,7 @@
 +.bingganqy.com
 +.binggo.com
 +.binghelengmei.com
++.bingimg.xyz
 +.bingjo.com
 +.binglai.net
 +.binglanggu.com
@@ -17355,6 +17356,7 @@
 +.btzgamepkg.com
 +.btzhcc.com
 +.btzthb.com
++.bua.pp.ua
 +.bubaigei.com
 +.bubalusplus.com
 +.bubbb.com
@@ -27799,6 +27801,7 @@
 +.debaochina.com
 +.deben.me
 +.debian-cdn.org
++.debug.group
 +.debug.moe
 +.debugdump.com
 +.debugo.com
@@ -46681,6 +46684,7 @@
 +.houqinbao.com
 +.houqun.net
 +.houquner.com
++.hourenlx.com
 +.hourui-arch.net
 +.house086.com
 +.house178.com
@@ -49736,6 +49740,7 @@
 +.ice1000.org
 +.ice138.com
 +.iceasy.com
++.iceawa.com
 +.icebear.me
 +.icebound.cc
 +.icecloud-car.com
@@ -63147,6 +63152,7 @@
 +.lybdfqh.com
 +.lybol.com
 +.lybtmy.com
++.lybua.top
 +.lybus.com
 +.lycheer.net
 +.lyckw.com
@@ -74583,6 +74589,7 @@
 +.qijiapay.com
 +.qijiayoudao.net
 +.qijilvxing.com
++.qijing.net
 +.qijishow.com
 +.qijishu.com
 +.qijiyun.vip
@@ -98103,6 +98110,7 @@
 +.xcxwo.com
 +.xcxymw.com
 +.xcxzww.com
++.xcyaigc.com
 +.xcyg.net
 +.xcz.im
 +.xczhmzb.com
@@ -105888,6 +105896,7 @@
 +.yujunjie.com
 +.yujunren.com
 +.yukaidi.com
++.yukaidi.top
 +.yukaiprecision.com
 +.yukeinfo.com
 +.yukeweb.com
