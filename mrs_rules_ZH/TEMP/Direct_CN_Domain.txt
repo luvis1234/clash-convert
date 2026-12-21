@@ -13569,6 +13569,7 @@
 +.baiduux.com
 +.baiduwaf.com
 +.baiduwebgame.com
++.baidux.shop
 +.baiduxiaodai.com
 +.baiduxiaoshuo.com
 +.baiduyangguang.org

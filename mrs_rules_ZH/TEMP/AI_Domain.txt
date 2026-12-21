@@ -1,3 +1,4 @@
++.302.ai
 +.abacus.ai
 +.abtestvm-sg.bytedance.com
 +.agentclientprotocol.com
@@ -12,6 +13,7 @@
 +.aicode.googleapis.com
 +.aida.googleapis.com
 +.aidemos.meta.com
++.aihubmix.com
 +.aiplatform.googleapis.com
 +.aisandbox-pa.googleapis.com
 +.aistudio.google.com
@@ -502,6 +504,7 @@ antigravity-pa.googleapis.com
 antigravity.googleapis.com
 antigravity.static.usercontent.goog
 api.cloudflare.com
+api.inferera.com
 api.msn.com
 api.ngc.nvidia.com
 appsgenaiserver-pa.clients.google.com
@@ -519,6 +522,7 @@ codewhisperer.us-east-1.amazonaws.com
 cognito-identity.us-east-1.amazonaws.com
 content-firebaseappcheck.googleapis.com
 copilot-proxy.githubusercontent.com
+copilot-reports.github.com
 copilot-workspace.githubnext.com
 copilotprodattachments.blob.core.windows.net
 daily-cloudcode-pa.googleapis.com
@@ -532,6 +536,7 @@ http-intake.logs.us5.datadoghq.com
 identitytoolkit.googleapis.com
 idetoolkits-hostedfiles.amazonaws.com
 idetoolkits.amazonwebservices.com
+images.workoscdn.com
 llama.developer.meta.com
 notebooklm-pa.googleapis.com
 notebooklm.googleapis.com
@@ -543,7 +548,13 @@ openaicomproductionae4b.blob.core.windows.net
 pay.google.com
 ppl-ai-file-upload.s3.amazonaws.com
 pplx-res.cloudinary.com
+production-copilot-host-austriaeast.webpubsub.azure.com
+production-copilot-host-centralus-02.webpubsub.azure.com
+production-copilot-host-centralus.webpubsub.azure.com
+production-copilot-host-eastasia.webpubsub.azure.com
 production-copilot-host-westus.webpubsub.azure.com
+production-copilot-host-westus3.webpubsub.azure.com
+production-copilot-host.webpubsub.azure.com
 production-openaicom-storage.azureedge.net
 q-developer-integration.us-east-1.api.aws
 r.bing.com
@@ -556,4 +567,5 @@ telemetry.aws-language-servers.us-east-1.amazonaws.com
 waa-pa.clients6.google.com
 webchannel-alkalimakersuite-pa.clients.google.com
 webchannel-alkalimakersuite-pa.clients6.google.com
+workos.imgix.net
 www.bing.com
