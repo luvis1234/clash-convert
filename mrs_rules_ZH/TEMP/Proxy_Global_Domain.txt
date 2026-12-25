@@ -3883,6 +3883,7 @@
 +.binance.vision
 +.binanceapi.com
 +.binancecnt.com
++.binancefuture.com
 +.binanceru.net
 +.binancezh.be
 +.binancezh.biz
@@ -7125,6 +7126,7 @@
 +.delltechnologiesworld.com
 +.deloitte
 +.delta
++.delta-dubbing.online
 +.deltacredit.ru
 +.deluxe.com.hk
 +.delvenetworks.com
@@ -21605,6 +21607,7 @@
 +.redditspace.com
 +.redditstatic.com
 +.redditstatus.com
++.reddituploads.com
 +.redfaptube.com
 +.redgifs.com
 +.redhat.com
@@ -26303,6 +26306,7 @@
 +.vercel.com
 +.vercel.dev
 +.vercel.events
++.vercel.link
 +.vercel.live
 +.vercel.pub
 +.vercel.sh
