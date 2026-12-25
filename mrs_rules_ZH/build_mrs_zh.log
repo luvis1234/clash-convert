@@ -1,6 +1,6 @@
 ========================================================================
 🚀 MRS ZH 规则构建开始
-🕒 开始时间: 2026-12-25 17:10:03
+🕒 开始时间: 2026-12-25 23:49:25
 📁 输出目录: /home/runner/work/clash-convert/clash-convert/mrs_rules_ZH
 📝 执行日志: /home/runner/work/clash-convert/clash-convert/mrs_rules_ZH/build_mrs_zh.log
 ========================================================================
@@ -14,108 +14,108 @@ Use tags: with_gvisor
 🔄 正在处理规则组: Reject_Ads ...
   ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.samsung-onlydomains.txt
     suffix=0, exact=194, ipcidr=0, classical=0
+  ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.apple-onlydomains.txt
+    suffix=0, exact=97, ipcidr=0, classical=0
   ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.vivo-onlydomains.txt
     suffix=0, exact=299, ipcidr=0, classical=0
-  ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.huawei-onlydomains.txt
-    suffix=0, exact=147, ipcidr=0, classical=0
-  ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.winoffice-onlydomains.txt
-    suffix=0, exact=401, ipcidr=0, classical=0
   ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.oppo-realme-onlydomains.txt
     suffix=0, exact=512, ipcidr=0, classical=0
   ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.amazon-onlydomains.txt
-    suffix=0, exact=375, ipcidr=0, classical=0
-  ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.apple-onlydomains.txt
-    suffix=0, exact=97, ipcidr=0, classical=0
-  ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.tiktok.extended-onlydomains.txt
-    suffix=0, exact=960, ipcidr=0, classical=0
+    suffix=0, exact=374, ipcidr=0, classical=0
+  ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.huawei-onlydomains.txt
+    suffix=0, exact=147, ipcidr=0, classical=0
   ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.xiaomi-onlydomains.txt
-    suffix=0, exact=365, ipcidr=0, classical=0
-  ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/urlshortener-onlydomains.txt
-    suffix=0, exact=9,338, ipcidr=0, classical=0
+    suffix=0, exact=364, ipcidr=0, classical=0
+  ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.winoffice-onlydomains.txt
+    suffix=0, exact=399, ipcidr=0, classical=0
   ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/ips/tif.txt
     suffix=0, exact=0, ipcidr=37,423, classical=0
+  ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/native.tiktok.extended-onlydomains.txt
+    suffix=0, exact=959, ipcidr=0, classical=0
+  ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/urlshortener-onlydomains.txt
+    suffix=0, exact=9,338, ipcidr=0, classical=0
   ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/anti.piracy-onlydomains.txt
-    suffix=0, exact=64,563, ipcidr=0, classical=0
+    suffix=0, exact=64,520, ipcidr=0, classical=0
   ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/tif.mini-onlydomains.txt
-    suffix=0, exact=124,632, ipcidr=0, classical=0
+    suffix=0, exact=124,560, ipcidr=0, classical=0
   ✓ https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt
-    suffix=218,302, exact=0, ipcidr=0, classical=0
+    suffix=217,884, exact=0, ipcidr=0, classical=0
   ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geosite/category-ads-all.yaml
-    suffix=217,933, exact=0, ipcidr=0, classical=0
-  ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/ultimate-onlydomains.txt
-    suffix=0, exact=295,045, ipcidr=0, classical=0
+    suffix=218,448, exact=0, ipcidr=0, classical=0
   ✓ https://raw.githubusercontent.com/217heidai/adblockfilters/main/rules/adblockmihomo.yaml
     suffix=241,657, exact=0, ipcidr=53, classical=0
   ✓ https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/AdvertisingTest/AdvertisingTest_Domain.yaml
     suffix=301,899, exact=12,873, ipcidr=285, classical=0
+  ✓ https://cdn.jsdelivr.net/gh/hagezi/dns-blocklists@latest/wildcard/ultimate-onlydomains.txt
+    suffix=0, exact=295,181, ipcidr=0, classical=0
   ✓ https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/AdvertisingTest/AdvertisingTest_Classical.yaml
     suffix=301,899, exact=12,873, ipcidr=629, classical=280
   📊 源处理结果: 成功 19/19，失败 0/19
-  🧹 开始域名去重。合并前域名数: 880,195
-  ✨ 域名去重完成。优化后域名数: 724,217
-  🛡️ 完整广告排除基准已建立：suffix=403,799, exact=320,418, ipcidr=33,149, classical=280, domain-keyword=280
+  🧹 开始域名去重。合并前域名数: 880,373
+  ✨ 域名去重完成。优化后域名数: 724,206
+  🛡️ 完整广告排除基准已建立：suffix=404,189, exact=320,017, ipcidr=33,149, classical=280, domain-keyword=280
 
 🔄 正在处理规则组: Direct_CN ...
-  ✓ https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/lancidr.txt
-    suffix=0, exact=0, ipcidr=28, classical=0
   ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geoip/private.yaml
     suffix=0, exact=0, ipcidr=28, classical=0
-  ✓ https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/cncidr.txt
-    suffix=0, exact=0, ipcidr=5,404, classical=0
-  ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geosite/tld-cn.yaml
-    suffix=48, exact=0, ipcidr=0, classical=0
+  ✓ https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/lancidr.txt
+    suffix=0, exact=0, ipcidr=28, classical=0
   ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geosite/private.yaml
     suffix=118, exact=14, ipcidr=0, classical=1
   ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geosite/category-bank-cn.yaml
     suffix=140, exact=0, ipcidr=0, classical=0
+  ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geosite/tld-cn.yaml
+    suffix=48, exact=0, ipcidr=0, classical=0
   ✓ https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/refs/heads/main/rule/Custom_Direct_Domain.yaml
     suffix=1,504, exact=94, ipcidr=0, classical=0
+  ✓ https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/cncidr.txt
+    suffix=0, exact=0, ipcidr=5,404, classical=0
   ✓ https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/ChinaIPs/ChinaIPs_IP.txt
     suffix=0, exact=0, ipcidr=19,619, classical=0
   ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geoip/cn.yaml
     suffix=0, exact=0, ipcidr=16,180, classical=0
-  ✓ https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/ChinaMaxNoIP/ChinaMaxNoIP_Domain.yaml
-    suffix=109,881, exact=270, ipcidr=0, classical=0
   ✓ https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt
     suffix=108,050, exact=44, ipcidr=0, classical=0
+  ✓ https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/ChinaMaxNoIP/ChinaMaxNoIP_Domain.yaml
+    suffix=109,881, exact=270, ipcidr=0, classical=0
   ⚠️ 检测到未知 Classical 规则类型: ip-asn=2, process-name=31
   ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geosite/cn.yaml
-    suffix=108,234, exact=32, ipcidr=0, classical=76
+    suffix=108,172, exact=32, ipcidr=0, classical=76
   📊 源处理结果: 成功 12/12，失败 0/12
   🛡️ Reject_Ads 直接重叠排除完成：Domain=1,468 (suffix=1,424, exact=44)，Classical=0
   🛡️ IP 排除：输入 CIDR=11,675，完全删除=0，部分拆分=591，排除地址数=17,090，输出 CIDR=132,539
-  🧹 开始域名去重。合并前域名数: 112,335
-  ✨ 域名去重完成。优化后域名数: 112,141
+  🧹 开始域名去重。合并前域名数: 112,334
+  ✨ 域名去重完成。优化后域名数: 112,140
 
 🔄 正在处理规则组: Proxy_Global ...
-  ⚠️ 检测到未知 Classical 规则类型: process-name=6
-  ✓ https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Google/Google.yaml
-    suffix=684, exact=1, ipcidr=5, classical=11
   ✓ https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/gfw.txt
-    suffix=4,493, exact=0, ipcidr=0, classical=0
+    suffix=4,497, exact=0, ipcidr=0, classical=0
   ✓ https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/tld-not-cn.txt
     suffix=817, exact=0, ipcidr=0, classical=0
-  ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geosite/tld-!cn.yaml
-    suffix=817, exact=0, ipcidr=0, classical=0
-  ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geosite/gfw.yaml
-    suffix=4,474, exact=0, ipcidr=0, classical=0
   ⚠️ 检测到未知 Classical 规则类型: process-name=27, process-name-regex=8, process-path-regex=15
   ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/clash/geolocation-!cn.yaml
     suffix=313, exact=135, ipcidr=0, classical=96
   ⚠️ 检测到未知 Classical 规则类型: ip-asn=2, process-name=32, process-name-regex=3, process-name-wildcard=4
   ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geosite/google.yaml
-    suffix=924, exact=128, ipcidr=5, classical=48
-  ✓ https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt
-    suffix=26,653, exact=254, ipcidr=0, classical=0
+    suffix=925, exact=128, ipcidr=5, classical=48
+  ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geosite/gfw.yaml
+    suffix=4,474, exact=0, ipcidr=0, classical=0
+  ⚠️ 检测到未知 Classical 规则类型: process-name=6
+  ✓ https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/Google/Google.yaml
+    suffix=684, exact=1, ipcidr=5, classical=11
   ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geoip/google.yaml
     suffix=0, exact=0, ipcidr=6,698, classical=0
+  ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geosite/tld-!cn.yaml
+    suffix=817, exact=0, ipcidr=0, classical=0
+  ✓ https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt
+    suffix=26,654, exact=254, ipcidr=0, classical=0
   ✓ https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Proxy/Proxy_Classical.yaml
     suffix=6,850, exact=9, ipcidr=100, classical=26
   📊 源处理结果: 成功 10/10，失败 0/10
   🛡️ Reject_Ads 直接重叠排除完成：Domain=635 (suffix=492, exact=143)，Classical=0
   🛡️ IP 排除：输入 CIDR=6,796，完全删除=0，部分拆分=21，排除地址数=1,423，输出 CIDR=7,945
-  🧹 开始域名去重。合并前域名数: 30,298
-  ✨ 域名去重完成。优化后域名数: 29,728
+  🧹 开始域名去重。合并前域名数: 30,299
+  ✨ 域名去重完成。优化后域名数: 29,729
 
 🔄 正在处理规则组: mydirect ...
   ✓ https://raw.githubusercontent.com/luvis1234/clash-convert/refs/heads/main/mydirect.txt
@@ -126,20 +126,20 @@ Use tags: with_gvisor
   ⚠️ 本规则组在广告重叠排除后没有剩余规则，旧输出将清理。
 
 🔄 正在处理规则组: AI ...
-  ⚠️ 检测到未知 Classical 规则类型: ip-asn=2, process-name=23
-  ✓ https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/clash/global.yaml
-    suffix=348, exact=136, ipcidr=6, classical=23
   ⚠️ 检测到未知 Classical 规则类型: ip-asn=2
   ✓ https://raw.githubusercontent.com/viewer12/OverseasAI.list/main/rule/Clash/OverseasAI/OverseasAI.list
     suffix=399, exact=85, ipcidr=2, classical=13
   ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geosite/category-ai-!cn.yaml
-    suffix=205, exact=45, ipcidr=0, classical=1
+    suffix=199, exact=54, ipcidr=0, classical=1
+  ⚠️ 检测到未知 Classical 规则类型: ip-asn=2, process-name=23
+  ✓ https://raw.githubusercontent.com/VPSDance/ai-proxy-rules/refs/heads/main/rules/clash/global.yaml
+    suffix=348, exact=136, ipcidr=6, classical=23
   ✓ https://fastly.jsdelivr.net/gh/blackmatrix7/ios_rule_script@master/rule/Clash/Gemini/Gemini.yaml
     suffix=7, exact=3, ipcidr=0, classical=3
   📊 源处理结果: 成功 4/4，失败 0/4
   🛡️ Reject_Ads 直接重叠排除完成：Domain=33 (suffix=10, exact=23)，Classical=0
   🛡️ IP 排除：输入 CIDR=6，完全删除=0，部分拆分=0，排除地址数=0，输出 CIDR=6
-  🧹 开始域名去重。合并前域名数: 714
+  🧹 开始域名去重。合并前域名数: 715
   ✨ 域名去重完成。优化后域名数: 674
 
 🔄 正在处理规则组: google ...
@@ -148,20 +148,20 @@ Use tags: with_gvisor
     suffix=684, exact=1, ipcidr=5, classical=11
   ⚠️ 检测到未知 Classical 规则类型: ip-asn=2, process-name=32, process-name-regex=3, process-name-wildcard=4
   ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geosite/google.yaml
-    suffix=924, exact=128, ipcidr=5, classical=48
+    suffix=925, exact=128, ipcidr=5, classical=48
   ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geoip/google.yaml
     suffix=0, exact=0, ipcidr=6,698, classical=0
   📊 源处理结果: 成功 3/3，失败 0/3
   🛡️ Reject_Ads 直接重叠排除完成：Domain=137 (suffix=82, exact=55)，Classical=0
   🛡️ IP 排除：输入 CIDR=6,698，完全删除=0，部分拆分=14，排除地址数=1,365，输出 CIDR=7,052
-  🧹 开始域名去重。合并前域名数: 915
-  ✨ 域名去重完成。优化后域名数: 834
+  🧹 开始域名去重。合并前域名数: 916
+  ✨ 域名去重完成。优化后域名数: 835
 
 🔄 正在处理规则组: NTP ...
-  ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geosite/category-ntp.yaml
-    suffix=39, exact=74, ipcidr=0, classical=0
   ✓ https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/refs/heads/master/rule/Clash/NTPService/NTPService.yaml
     suffix=82, exact=0, ipcidr=0, classical=0
+  ✓ https://raw.githubusercontent.com/bgpeer/rules/refs/heads/main/geo/geosite/category-ntp.yaml
+    suffix=39, exact=74, ipcidr=0, classical=0
   📊 源处理结果: 成功 2/2，失败 0/2
   🛡️ Reject_Ads 直接重叠排除完成：Domain=1 (suffix=0, exact=1)，Classical=0
   🛡️ IP 排除：输入 CIDR=0，完全删除=0，部分拆分=0，排除地址数=0，输出 CIDR=0
@@ -179,23 +179,23 @@ Use tags: with_gvisor
   🧹 开始域名去重。合并前域名数: 321
   ✨ 域名去重完成。优化后域名数: 160
 
-🔎 Reject_Ads DOMAIN-KEYWORD 自身精简完成：精简前=724,217，移除=28,655 (suffix=18,113, exact=10,542)，保留=695,562
+🔎 Reject_Ads DOMAIN-KEYWORD 自身精简完成：精简前=724,206，移除=28,648 (suffix=18,113, exact=10,535)，保留=695,558
   ℹ️ DOMAIN-KEYWORD 仅精简 Reject_Ads 自身域名；未用于其他规则组的域名子串排除。
 
 📦 开始生成最终规则集文件 ...
 
   ▶ 生成规则组: Reject_Ads
-  ✅ MRS 已生成: mrs_rules_ZH/Reject_Ads_Domain.mrs (5,349,213 bytes)
+  ✅ MRS 已生成: mrs_rules_ZH/Reject_Ads_Domain.mrs (5,349,438 bytes)
   ✅ MRS 已生成: mrs_rules_ZH/Reject_Ads_IP.mrs (88,019 bytes)
   📝 Classical text 已生成: mrs_rules_ZH/Reject_Ads_Classical.txt (共 280 条规则)
 
   ▶ 生成规则组: Direct_CN
-  ✅ MRS 已生成: mrs_rules_ZH/Direct_CN_Domain.mrs (542,665 bytes)
+  ✅ MRS 已生成: mrs_rules_ZH/Direct_CN_Domain.mrs (542,787 bytes)
   ✅ MRS 已生成: mrs_rules_ZH/Direct_CN_IP.mrs (154,308 bytes)
   📝 Classical text 已生成: mrs_rules_ZH/Direct_CN_Classical.txt (共 77 条规则)
 
   ▶ 生成规则组: Proxy_Global
-  ✅ MRS 已生成: mrs_rules_ZH/Proxy_Global_Domain.mrs (210,104 bytes)
+  ✅ MRS 已生成: mrs_rules_ZH/Proxy_Global_Domain.mrs (210,086 bytes)
   ✅ MRS 已生成: mrs_rules_ZH/Proxy_Global_IP.mrs (9,647 bytes)
   📝 Classical text 已生成: mrs_rules_ZH/Proxy_Global_Classical.txt (共 166 条规则)
 
@@ -205,7 +205,7 @@ Use tags: with_gvisor
   📝 Classical text 已生成: mrs_rules_ZH/AI_Classical.txt (共 35 条规则)
 
   ▶ 生成规则组: google
-  ✅ MRS 已生成: mrs_rules_ZH/google_Domain.mrs (7,035 bytes)
+  ✅ MRS 已生成: mrs_rules_ZH/google_Domain.mrs (7,050 bytes)
   ✅ MRS 已生成: mrs_rules_ZH/google_IP.mrs (8,104 bytes)
   📝 Classical text 已生成: mrs_rules_ZH/google_Classical.txt (共 48 条规则)
 
@@ -220,6 +220,6 @@ Use tags: with_gvisor
 ✅ 成功源: 53
 ❌ 失败源: 0
 📦 成功输出: 17 个
-⏱️ 总耗时: 55.86 秒
+⏱️ 总耗时: 52.91 秒
 📝 日志文件: mrs_rules_ZH/build_mrs_zh.log
 ========================================================================

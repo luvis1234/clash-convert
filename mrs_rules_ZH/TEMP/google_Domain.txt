@@ -5,6 +5,7 @@
 +.abc.xyz
 +.actifio.com
 +.adgoogle.net
++.ai.dev
 +.ai.studio
 +.amp.dev
 +.ampproject.com
