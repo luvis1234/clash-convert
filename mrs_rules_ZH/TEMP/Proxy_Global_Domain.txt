@@ -1901,6 +1901,7 @@
 +.annas-archive.pk
 +.annas-archive.se
 +.annatam.com
++.anntw.com
 +.annualpelvicexam.com
 +.annualreviews.org
 +.anobii.com
@@ -2524,6 +2525,7 @@
 +.asiaone.com
 +.asiasociety.org
 +.asiatgp.com
++.asiatimes.com
 +.asiatoday.us
 +.asjmapihost.cc
 +.ask.com
@@ -4979,6 +4981,7 @@
 +.bunnycdn.net
 +.bunnycdn.ru
 +.bunnylust.com
++.bunshun.jp
 +.burningcamel.com
 +.burstly.net
 +.burstlyrewards.com
@@ -5530,6 +5533,7 @@
 +.cdnmhws.cc
 +.cdnmhwscc.vip
 +.cdnpure.com
++.cdns.com.tw
 +.cdnst.net
 +.cdnuc.vip
 +.cdnvideo.ru
@@ -5752,9 +5756,11 @@
 +.chess.com
 +.chesscomfiles.com
 +.chhongbi.org
++.chiangraitimes.com
 +.chianxv.buzz
 +.chibabank.co.jp
 +.chibakogyo-bank.co.jp
++.chibanippo.co.jp
 +.chicagolandbmw.com
 +.chicagoncmtv.com
 +.chicksonblackdicks.com
@@ -5892,6 +5898,7 @@
 +.chubbypornonly.com
 +.chubold.com
 +.chubun.com
++.chugoku-np.co.jp
 +.chugokubank.co.jp
 +.chuizi.net
 +.chuneo.xyz
@@ -6197,6 +6204,7 @@
 +.cnet.com
 +.cnet.de
 +.cnetfrance.fr
++.cnews.com.tw
 +.cnineu.com
 +.cnivogue.com.au
 +.cnix-gov-cn.com
@@ -7276,6 +7284,7 @@
 +.dialga.com
 +.dialogflow.com
 +.diamantewebcam.com
++.diamond.jp
 +.diamondgirls.co.uk
 +.diamondgirlstudio.com
 +.dianapost.com
@@ -11022,6 +11031,7 @@
 +.globaljihad.net
 +.globalmediaoutreach.com
 +.globalmuseumoncommunism.org
++.globalnewstv.com.tw
 +.globalrescue.net
 +.globalriskregulator.com
 +.globalsecurity.org
@@ -11698,6 +11708,7 @@
 +.gumtree.sg
 +.gun-world.net
 +.gunmabank.co.jp
++.gunosy.com
 +.gunsamerica.com
 +.gunsandammo.com
 +.guo.media
@@ -12419,6 +12430,7 @@
 +.hoes.com
 +.hoge.7jp.info
 +.hojemacau.com.mo
++.hokkaido-np.co.jp
 +.hokkoku.co.jp
 +.hokuetsubank.co.jp
 +.hokutobank.co.jp
@@ -13000,6 +13012,7 @@
 +.i-book.net
 +.i-cable.com
 +.i-cablecomm.com
++.i-meihua.com
 +.i-o-u.info
 +.i-part.com.tw
 +.i-scmp.com
@@ -14307,6 +14320,7 @@
 +.izles.net
 +.izlesem.org
 +.izmirautodeskegitimleri.com
++.j-cast.com
 +.j.mp
 +.j2objc.org
 +.jabcomix.com
@@ -14520,6 +14534,7 @@
 +.jb.gg
 +.jb22.lol
 +.jbe-platform.com
++.jbpress.ismedia.jp
 +.jbtalks.cc
 +.jbtalks.com
 +.jbtalks.my
@@ -14883,6 +14898,7 @@
 +.kamkombank.ru
 +.kampalaexclusiveescorts.com
 +.kanald.com.tr
++.kanaloco.jp
 +.kanav.info
 +.kankan.today
 +.kannewyork.com
@@ -15150,6 +15166,7 @@
 +.knoxemm.com
 +.koalaporn.com
 +.kobbeatssbydredk.com
++.kobe-np.co.jp
 +.kobe-pastel.com
 +.kobo.com
 +.kobobooks.com
@@ -15276,6 +15293,7 @@
 +.kyofun.com
 +.kyohk.net
 +.kyoto
++.kyoto-np.co.jp
 +.kyotobank.co.jp
 +.kyoyue.com
 +.kyurem.com
@@ -18286,7 +18304,9 @@
 +.newpppp.com
 +.news.co.uk
 +.news.com.au
++.news.livedoor.com
 +.news.net.au
++.news.ntv.co.jp
 +.news.omy.sg
 +.news1.kr
 +.news100.com.tw
@@ -18306,6 +18326,7 @@
 +.newscorpaustralia.com
 +.newsdetox.ca
 +.newsdh.com
++.newsdig.tbs.co.jp
 +.newsensations.com
 +.newsextv.com
 +.newsexwap.com
@@ -18320,6 +18341,7 @@
 +.newsmaxtv.com
 +.newsnowfox.com
 +.newspeak.cc
++.newspicks.com
 +.newsprestigenetwork.com.au
 +.newsprinters.co.uk
 +.newssyndication.com
@@ -18457,6 +18479,7 @@
 +.niconico.com
 +.nicoseiga.jp
 +.nicovideo.jp
++.nifty.com
 +.nighost.org
 +.night.livedoor.biz
 +.nightclub.eu
@@ -18681,6 +18704,7 @@
 +.niosii.net
 +.nipbank.ru
 +.nirsoft.net
++.nishinippon.co.jp
 +.nishinipponbank.co.jp
 +.nissan
 +.nissay
@@ -19208,6 +19232,7 @@
 +.okex.com
 +.okinawa
 +.okinawabank.co.jp
++.okinawatimes.co.jp
 +.okiwine.jp
 +.okk.tw
 +.okkisokuho.com
@@ -20241,6 +20266,7 @@
 +.pinterest.vn
 +.pinterestmail.com
 +.pintool.com
++.pinview.com.tw
 +.pioneer
 +.pipii.tv
 +.piposay.com
@@ -20895,6 +20921,7 @@
 +.presentation.new
 +.presentationzen.com
 +.president.ir
++.president.jp
 +.presidentlee.tw
 +.press.vin
 +.pressria.ru
@@ -23159,6 +23186,7 @@
 +.slinkset.com
 +.slobodnaevropa.mk
 +.slotbitches.com
++.slownews.com
 +.slutload.com
 +.slutmoonbeam.com
 +.sluts.xyz
@@ -23188,6 +23216,7 @@
 +.smartline.com.au
 +.smartmailcloud.com
 +.smartnastran.com
++.smartnews.com
 +.smartone.com
 +.smartoneholdings.com
 +.smartonerobotics.com
@@ -24297,6 +24326,7 @@
 +.taiwannews.com.tw
 +.taiwanonline.cc
 +.taiwansex.tw
++.taiwantimes.com.tw
 +.taiwantoday.tw
 +.taiwantp.net
 +.taiwantt.org.tw
@@ -24355,6 +24385,7 @@
 +.target.com
 +.targetimg1.com
 +.tarkov.com
++.taronews.tw
 +.tascn.com.au
 +.tasexy.com
 +.tasexy.top
@@ -24593,8 +24624,11 @@
 +.thaichix.com
 +.thaicn.com
 +.thaicuties.com
++.thaiexaminer.com
 +.thaigirls.net
 +.thaigirls100.net
++.thaipbsworld.com
++.thaipublica.org
 +.thanksloyalty.com
 +.thawte.com
 +.thawte.de
@@ -25125,6 +25159,7 @@
 +.tokyo
 +.tokyo-247.com
 +.tokyo-hot.com
++.tokyo-np.co.jp
 +.tokyo-porn-tube.com
 +.tokyo-sports.co.jp
 +.tokyo-tosho.net
@@ -25730,6 +25765,7 @@
 +.twyac.org
 +.tx.me
 +.tx5254.com
++.txbiz.tv-tokyo.co.jp
 +.txcloud.net
 +.txdirectv.com
 +.txmblr.com
