@@ -11,8 +11,6 @@
 +.ai.studio
 +.ai21.com
 +.ai21labs.com
-+.aicode.googleapis.com
-+.aida.googleapis.com
 +.aidemos.meta.com
 +.aihubmix.com
 +.aiplatform.googleapis.com
@@ -201,7 +199,6 @@
 +.g.ai
 +.gamma.app
 +.gcp.databricks.com
-+.geller-pa.googleapis.com
 +.gemini.google
 +.gemini.google.com
 +.gemini.gstatic.com
@@ -272,7 +269,6 @@
 +.krea.ai
 +.labs.google
 +.labs.google.com
-+.labstailwind.pa.googleapis.com
 +.lambda.ai
 +.langchain.com
 +.langfuse.com
@@ -437,7 +433,6 @@
 +.resemble.ai
 +.respeecher.com
 +.riffusion.com
-+.robinfrontend-pa.googleapis.com
 +.roocode.com
 +.runpod.io
 +.runway.com
@@ -555,6 +550,8 @@ ai-gateway.vercel.sh
 ai.developer.meta.com
 aicode.clients.google.com
 aicode.clients6.google.com
+aicode.googleapis.com
+aida.googleapis.com
 aigc.s3.amazonaws.com
 aisandbox-pa-webchannel.clients6.google.com
 alkalicore-pa.clients.google.com
@@ -620,6 +617,7 @@ images.higgs.ai
 images.workoscdn.com
 img-1336283408.cos.accelerate.myqcloud.com
 kieai.redpandaai.co
+labstailwind.pa.googleapis.com
 llama.developer.meta.com
 northamerica-northeast1-texttospeech.googleapis.com
 notebooklm-pa.googleapis.com
@@ -645,6 +643,7 @@ production-copilot-host.webpubsub.azure.com
 production-openaicom-storage.azureedge.net
 q-developer-integration.us-east-1.api.aws
 r.bing.com
+robinfrontend-pa.googleapis.com
 runway-static-assets.s3.amazonaws.com
 securetoken.googleapis.com
 servd-anthropic-website.b-cdn.net
