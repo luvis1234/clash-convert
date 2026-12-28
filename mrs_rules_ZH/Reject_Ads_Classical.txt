@@ -1,3 +1,7 @@
+domain-keyword,-ad.sm.cn
+domain-keyword,-ad.video.yximgs.com
+domain-keyword,-ad.wtzw.com
+domain-keyword,-be-pack-sign.pglstatp-toutiao.com
 domain-keyword,-logging.nextmedia.com
 domain-keyword,-rtb.gravite.net
 domain-keyword,-s2s.sensic.net
