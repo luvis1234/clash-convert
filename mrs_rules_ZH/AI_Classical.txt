@@ -18,6 +18,8 @@ ip-asn,14061,no-resolve
 ip-asn,20473,no-resolve
 ip-asn,399358,no-resolve
 ip-asn,401518,no-resolve
+process-name,agy
+process-name,agy.exe
 process-name,antigravity
 process-name,antigravity.exe
 process-name,augment
