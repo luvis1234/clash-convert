@@ -979,6 +979,7 @@
 +.adpl.org.hk
 +.adporn.cc
 +.adpornu.xyz
++.ads.yandex
 +.adskcloud.com
 +.adskcloud.net
 +.adskeng.net
@@ -23891,6 +23892,7 @@
 +.steezylist.com
 +.steganos.com
 +.steganos.net
++.stel.com
 +.stellasora.global
 +.stellasora.jp
 +.stepchina.com
@@ -26148,6 +26150,7 @@
 +.v2.hysteria.network
 +.v2ex.co
 +.v2ex.com
++.v2ex.pro
 +.v2fly.org
 +.v2mm.tech
 +.v2ph.com
