@@ -13708,6 +13708,7 @@
 +.instituteofwar.org
 +.instructables.com
 +.insuyo.xyz
++.int-azure-api.net
 +.intagram.com
 +.intagrm.com
 +.intc.com
@@ -18052,6 +18053,7 @@
 +.namgyalmonastery.org
 +.namu.wiki
 +.nan-net.com
++.nano.org
 +.nanopool.org
 +.nantobank.co.jp
 +.nanyang.com
@@ -21678,6 +21680,7 @@
 +.regiongold.com
 +.registerhulu.com
 +.registry.google
++.regprivate.ru
 +.reimu.net
 +.reiporno.com
 +.relateiq.com
@@ -23813,6 +23816,7 @@
 +.starott.com
 +.starp2p.com
 +.starplus.com
++.starrails.com
 +.starship-ent.com
 +.starsze.icu
 +.start.com
@@ -26084,6 +26088,7 @@
 +.usvimosquito.com
 +.usvimosquitoproject.com
 +.utdstc.com
++.utopia.cool
 +.utopianpal.com
 +.uu-gg.com
 +.uug22.com
@@ -27691,6 +27696,7 @@
 +.wimpmusic.com
 +.windows
 +.windows-int.net
++.windows-ppe.net
 +.windows.com
 +.windows.net
 +.windows.nl
