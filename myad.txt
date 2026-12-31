@@ -1,4 +1,4 @@
-# Update Time: 2026-12-30 00:05:30 UTC
+# Update Time: 2026-12-31 00:20:00 UTC
 # Total Domains: 1220
 
 .1rtb.net
