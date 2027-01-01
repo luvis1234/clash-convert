@@ -5,6 +5,7 @@
 +.abc.xyz
 +.actifio.com
 +.adgoogle.net
++.adsbygoogle.com
 +.ai.dev
 +.ai.studio
 +.amp.dev
@@ -451,6 +452,7 @@
 +.googlefiber.com
 +.googlefiber.net
 +.googlefinland.com
++.googlegroups.com
 +.googlemail.com
 +.googlemaps.com
 +.googlemashups.com

@@ -557,6 +557,7 @@
 +.windsurf.com
 +.withpersona.com
 +.wordtune.com
++.workbuddy.ai
 +.workos.com
 +.writer.com
 +.writesonic.com
