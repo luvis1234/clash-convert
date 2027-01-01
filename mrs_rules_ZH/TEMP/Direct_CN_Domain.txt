@@ -9454,6 +9454,7 @@
 +.abcerikk8.com
 +.abcfintech.com
 +.abchina.com
++.abchina.com.cn
 +.abchinalife.com
 +.abcjiaoyu.com
 +.abckantu.com
@@ -22490,6 +22491,7 @@
 +.citic-prudential.com.cn
 +.citic-wealth.com
 +.citic.com
++.citicaibank.cn
 +.citicbank.com
 +.citicbankuser.com
 +.citiccapital.com
@@ -25488,6 +25490,7 @@
 +.crazypm.com
 +.crazyrtc.com
 +.crazywong.com
++.crbank.com.cn
 +.crbbg.com
 +.crbc.com
 +.crbeverage.com
@@ -47037,6 +47040,7 @@
 +.hsay.com
 +.hsayi.com
 +.hsbank.cc
++.hsbank.com.cn
 +.hsbbs.com
 +.hsbc.com.cn
 +.hsbc.com.hk
@@ -55499,6 +55503,7 @@
 +.jsbank.org
 +.jsbc.com
 +.jsbcfl.com
++.jsbchina.cn
 +.jsbeiyang.com
 +.jsbestop.com
 +.jsbexam.com
@@ -68003,6 +68008,7 @@
 +.nbbiao.com
 +.nbbjack.com
 +.nbbuxiutie.com
++.nbcb.com.cn
 +.nbcbd.com
 +.nbchao.com
 +.nbchen.com
@@ -111178,6 +111184,7 @@
 +.ztlycm.com
 +.ztmao.com
 +.ztmvip.com
++.ztmy.top
 +.ztn.com
 +.ztna-dingtalk.com
 +.ztnews.net
