@@ -14319,6 +14319,7 @@
 +.bb-hy.com
 +.bb-pco.com
 +.bb06.com
++.bb1y.com
 +.bb361a58c1015.beer
 +.bb3a14ca57af4d81.com
 +.bb730b04b6cc8c57.com
@@ -44921,6 +44922,7 @@
 +.heywhale.com
 +.heywoodsminiprogram.com
 +.heyyo.com
++.heyyodj.com
 +.hez70.com
 +.heze.cc
 +.hezebus.com
